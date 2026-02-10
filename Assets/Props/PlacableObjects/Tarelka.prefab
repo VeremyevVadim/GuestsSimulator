@@ -135,6 +135,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6591141360555336071, guid: aaa2d45771a5e314dbeb2f6f35bacdbd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5cbd8ab0eab4a3148a501ef09903fd68, type: 2}
     - target: {fileID: -1221513280445963350, guid: aaa2d45771a5e314dbeb2f6f35bacdbd, type: 3}
       propertyPath: m_Layer
       value: 15
@@ -143,10 +147,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 126
       objectReference: {fileID: 0}
+    - target: {fileID: -811435000558214361, guid: aaa2d45771a5e314dbeb2f6f35bacdbd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5cbd8ab0eab4a3148a501ef09903fd68, type: 2}
     - target: {fileID: -730237964528930008, guid: aaa2d45771a5e314dbeb2f6f35bacdbd, type: 3}
       propertyPath: m_ReceiveGI
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: -730237964528930008, guid: aaa2d45771a5e314dbeb2f6f35bacdbd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5cbd8ab0eab4a3148a501ef09903fd68, type: 2}
     - target: {fileID: 919132149155446097, guid: aaa2d45771a5e314dbeb2f6f35bacdbd, type: 3}
       propertyPath: m_Name
       value: DecorationSet_Plates_01_Mesh
